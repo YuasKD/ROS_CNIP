@@ -4992,6 +4992,7 @@ add list=CNIP address=161.248.42.0/23
 add list=CNIP address=161.248.84.0/23
 add list=CNIP address=161.248.92.0/23
 add list=CNIP address=161.248.136.0/23
+add list=CNIP address=162.4.168.0/23
 add list=CNIP address=162.14.0.0/20
 add list=CNIP address=162.14.16.0/20
 add list=CNIP address=162.14.32.0/21
